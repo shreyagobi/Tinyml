@@ -1,17 +1,21 @@
-# TinyML Lab Programs — Shreya G (2548553)
+# Lab 4: Quantization-Aware Training (QAT) vs Post-Training Quantization
 
-MSc AI & ML, Tiny Machine Learning (MAI524B-5)
+**Aim:** Compare a model trained with QAT against one converted with post-training quantization (PTQ) and a float32 baseline.
 
-| Lab | Topic | Branch | Folder |
-|---|---|---|---|
-| 1 | Rotational dynamics & edge-AI payload safety | lab-1 | lab1 (code is in the lab manual) |
-| 2 | Multi-class HAR & quantization analysis | lab-2 | lab2 |
-| 3 | Spell/wand gesture classifier (CIA-1) | lab-3 | lab3 |
-| 4 | Quantization-aware training (QAT) | lab-4 | lab4 |
-| 5 | Keyword spotting (yes/no CNN) | lab-5 | lab5 |
-| 6 | Field-trial voice emergency stop | lab-6 | lab6 |
-| 7 | Visual Wake Words with transfer learning | lab-7 | lab7 |
-| 9 | Person detection on ESP32 | lab-9 | lab9 |
-| 10 | Full lab manual | main | manual |
+**Files**
+- `lab4/lab4_qat.ipynb`: the notebook (outputs included).
+- `lab4/lab4_qat.py`: the code exported from the notebook.
 
-Lab 8 was a demonstration in class and is not included.
+**Method:** Four motion classes (Still, Walk, Shake, Circular) from Phyphox accelerometer recordings. 1-second windows with 50% overlap. Trained a float32 CNN, converted it to int8 with PTQ, and fine-tuned a QAT version before converting.
+
+**Results (from the notebook output)**
+
+| Model | Size | Test accuracy |
+|---|---|---|
+| Float32 | 6.13 KB | 97.81% |
+| PTQ int8 | 4.61 KB | 97.81% |
+| QAT int8 | 4.94 KB | 98.91% |
+
+**Missing:** the Phyphox zip recordings are not in the repository.
+
+Full write-up: [manual](https://github.com/shreyagobi/Tinyml/tree/main/manual).
