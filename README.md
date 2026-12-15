@@ -1,17 +1,14 @@
-# TinyML Lab Programs — Shreya G (2548553)
+# Lab 1: Real-Time Rotational Dynamics & Edge-AI Payload Safety
 
-MSc AI & ML, Tiny Machine Learning (MAI524B-5)
+**Aim:** Use gyroscope data from a phone to study rotation and decide whether the payload is safe, running the decision on the device.
 
-| Lab | Topic | Branch | Folder |
-|---|---|---|---|
-| 1 | Rotational dynamics & edge-AI payload safety | lab-1 | lab1 (code is in the lab manual) |
-| 2 | Multi-class HAR & quantization analysis | lab-2 | lab2 |
-| 3 | Spell/wand gesture classifier (CIA-1) | lab-3 | lab3 |
-| 4 | Quantization-aware training (QAT) | lab-4 | lab4 |
-| 5 | Keyword spotting (yes/no CNN) | lab-5 | lab5 |
-| 6 | Field-trial voice emergency stop | lab-6 | lab6 |
-| 7 | Visual Wake Words with transfer learning | lab-7 | lab7 |
-| 9 | Person detection on ESP32 | lab-9 | lab9 |
-| 10 | Full lab manual | main | manual |
+**Files**
+- `lab1/lab1_gyro_edge_ai.py`: the lab code, in order from the manual (printed output removed).
+- `lab1/README.md`: short notes for this folder.
+- Full write-up with outputs, results and conclusions: [`manual/`](https://github.com/shreyagobi/Tinyml/tree/main/manual) (Lab 1 section).
 
-Lab 8 was a demonstration in class and is not included.
+**How to run:** Export `phyphox_gyro_data.csv` from the phyphox gyroscope experiment, place it in the working folder, then run the script.
+
+**Missing:** the raw CSV (22,144 samples) is not in the repository.
+
+**Other labs:** [main README](https://github.com/shreyagobi/Tinyml#lab-index)
