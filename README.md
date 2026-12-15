@@ -1,17 +1,35 @@
 # TinyML Lab Programs — Shreya G (2548553)
 
-MSc AI & ML, Tiny Machine Learning (MAI524B-5)
+MSc Artificial Intelligence and Machine Learning · Tiny Machine Learning (MAI524B-5) · 2026
 
-| Lab | Topic | Branch | Folder |
+This repository holds the lab programs for the TinyML course. Each lab is on its own branch so it can be reviewed separately. The full lab manual (Word) is in [`manual/`](manual/ShreyaG_2548553_TinyML_Lab_Manual_Updated.docx) on this branch.
+
+## Lab index
+
+| Lab | Topic | Code | Status |
 |---|---|---|---|
-| 1 | Rotational dynamics & edge-AI payload safety | lab-1 | lab1 (code is in the lab manual) |
-| 2 | Multi-class HAR & quantization analysis | lab-2 | lab2 |
-| 3 | Spell/wand gesture classifier (CIA-1) | lab-3 | lab3 |
-| 4 | Quantization-aware training (QAT) | lab-4 | lab4 |
-| 5 | Keyword spotting (yes/no CNN) | lab-5 | lab5 |
-| 6 | Field-trial voice emergency stop | lab-6 | lab6 |
-| 7 | Visual Wake Words with transfer learning | lab-7 | lab7 |
-| 9 | Person detection on ESP32 | lab-9 | lab9 |
-| 10 | Full lab manual | main | manual |
+| 1 | Real-Time Rotational Dynamics & Edge-AI Payload Safety | [`lab-1`](https://github.com/shreyagobi/Tinyml/tree/lab-1) | Code from the manual; raw phyphox CSV not included |
+| 2 | Multi-Class Human Activity Recognition & Quantization Analysis | [`lab-2`](https://github.com/shreyagobi/Tinyml/tree/lab-2) | Complete |
+| 3 | Spell-Casting Wand: Gesture Classification (CIA-1) | [`lab-3`](https://github.com/shreyagobi/Tinyml/tree/lab-3) | Sensor input files not included |
+| 4 | Quantization-Aware Training vs Post-Training Quantization | [`lab-4`](https://github.com/shreyagobi/Tinyml/tree/lab-4) | Complete; Phyphox recordings not included |
+| 5 | Keyword Spotting: "yes" / "no" | [`lab-5`](https://github.com/shreyagobi/Tinyml/tree/lab-5) | Complete |
+| 6 | Field Trial: Voice Emergency Stop | [`lab-6`](https://github.com/shreyagobi/Tinyml/tree/lab-6) | Streaming test needs re-running; several clips are generated, not recorded |
+| 7 | Visual Wake Words with Transfer Learning | [`lab-7`](https://github.com/shreyagobi/Tinyml/tree/lab-7) | Complete; final threshold to be confirmed |
+| 8 | Demonstration | — | Shown in class; not submitted |
+| 9 | Person Detection with Visual Wake Words on ESP32 | [`lab-9`](https://github.com/shreyagobi/Tinyml/tree/lab-9) | Laptop results complete; ESP32 measurements pending |
+| 10 | Full Lab Manual | [`manual/`](manual/ShreyaG_2548553_TinyML_Lab_Manual_Updated.docx) | Index of all labs with links |
 
-Lab 8 was a demonstration in class and is not included.
+## How to run
+
+- The notebooks are written for **Google Colab**. Open a notebook from its branch (or download it) and run the cells top to bottom.
+- Some cells upload files (`files.upload()`) or download datasets. The required files are listed in each lab's README where they are not included.
+- Lab 3 expects the Phyphox CSVs and `Duel.zip`. Lab 4 expects the Phyphox zip recordings. Lab 9 needs a webcam and, for the hardware stage, an ESP32.
+
+## Notes
+
+- Code is exported to `.py` where the lab branch includes it. The notebook is always the reference version.
+- Recordings made in Colab with generated data are labelled as generated in the notebook output. They are not real recordings.
+
+## Author
+
+Shreya G · Reg. no. 2548553
