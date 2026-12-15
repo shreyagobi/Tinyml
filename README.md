@@ -19,6 +19,19 @@ This repository holds the lab programs for the TinyML course. Each lab is on its
 | 9 | Person Detection with Visual Wake Words on ESP32 | [`lab-9`](https://github.com/shreyagobi/Tinyml/tree/lab-9) | Laptop results complete; ESP32 measurements pending |
 | 10 | Full Lab Manual | [`manual/`](manual/ShreyaG_2548553_TinyML_Lab_Manual_Updated.docx) | Index of all labs with links |
 
+## Repository layout
+
+- `main`: this page, and the full lab manual in [`manual/`](manual/ShreyaG_2548553_TinyML_Lab_Manual_Updated.docx).
+- `lab-N` branches: one per lab. Each branch opens on its own README with the aim, method, results, and anything still missing.
+
+Lab 1's branch holds the code from the manual. Labs 2, 3, 4, 5, 7 and 9 hold the notebooks with their saved outputs, plus `.py` versions. Lab 6 holds the field-trial notebook, the Lab 5 model it uses, and the audio clips.
+
+## For the evaluator
+
+- Start with the lab index above. Each row links to the lab's branch.
+- Each branch has the lab's results from its saved notebook output.
+- Items marked **Missing** or **Open** are listed in the branch README and in the manual. They are not hidden.
+
 ## How to run
 
 - The notebooks are written for **Google Colab**. Open a notebook from its branch (or download it) and run the cells top to bottom.
