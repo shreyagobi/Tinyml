@@ -1,17 +1,24 @@
-# TinyML Lab Programs — Shreya G (2548553)
+# Lab 2: Multi-Class Human Activity Recognition & Quantization Analysis
 
-MSc AI & ML, Tiny Machine Learning (MAI524B-5)
+**Aim:** Recognize idle, walking and situps from phone accelerometer data, then compare the model before and after quantization.
 
-| Lab | Topic | Branch | Folder |
-|---|---|---|---|
-| 1 | Rotational dynamics & edge-AI payload safety | lab-1 | lab1 (code is in the lab manual) |
-| 2 | Multi-class HAR & quantization analysis | lab-2 | lab2 |
-| 3 | Spell/wand gesture classifier (CIA-1) | lab-3 | lab3 |
-| 4 | Quantization-aware training (QAT) | lab-4 | lab4 |
-| 5 | Keyword spotting (yes/no CNN) | lab-5 | lab5 |
-| 6 | Field-trial voice emergency stop | lab-6 | lab6 |
-| 7 | Visual Wake Words with transfer learning | lab-7 | lab7 |
-| 9 | Person detection on ESP32 | lab-9 | lab9 |
-| 10 | Full lab manual | main | manual |
+**Files**
+- `lab2/lab2_har_quantization.ipynb`: the notebook (outputs included).
+- `lab2/lab2_har_quantization.py`: the code exported from the notebook.
 
-Lab 8 was a demonstration in class and is not included.
+**Method:** 1-second windows at 100 Hz, three features per window (mean, standard deviation, RMS). Small dense network (128-64-32-3). Compared Float32, dynamic range, Float16 and full int8 TFLite models.
+
+**Results (from the notebook output)**
+
+| Model | Size | Accuracy |
+|---|---|---|
+| Float32 | 45.18 KB | 97.62% |
+| Dynamic range | 16.37 KB | 97.62% |
+| Float16 | 24.77 KB | 97.62% |
+| Full integer (int8) | 19.45 KB | 97.62% |
+
+**To run:** open in Google Colab. The notebook asks you to upload `idle.csv`, `walking.csv` and `situps.csv`.
+
+**Missing:** the phyphox recordings are not in the repository. The outputs above are from the saved notebook.
+
+Full write-up: [manual](https://github.com/shreyagobi/Tinyml/tree/main/manual).
