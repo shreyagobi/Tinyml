@@ -12,6 +12,6 @@ MSc AI & ML, Tiny Machine Learning (MAI524B-5)
 | 6 | Field-trial voice emergency stop | lab-6 | lab6 |
 | 7 | Visual Wake Words with transfer learning | lab-7 | lab7 |
 | 9 | Person detection on ESP32 | lab-9 | lab9 |
-| 10 | Full lab manual (all labs) | main | manual |
+| 10 | Full lab manual | main | manual |
 
 Lab 8 was a demonstration in class and is not included.
