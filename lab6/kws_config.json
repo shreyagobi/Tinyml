@@ -1,0 +1,34 @@
+{
+  "model_name": "kws_stop_detector",
+  "model_file": "kws_int8.tflite",
+  "version": "1.0",
+  "classes": [
+    "stop",
+    "_unknown_",
+    "_silence_"
+  ],
+  "num_classes": 3,
+  "sample_rate": 16000,
+  "clip_duration_ms": 1000,
+  "window_size_ms": 30,
+  "hop_size_ms": 20,
+  "num_mfcc": 10,
+  "num_mel_bins": 40,
+  "fft_length": 512,
+  "input_shape": [
+    49,
+    10,
+    1
+  ],
+  "num_frames": 49,
+  "quantization": "int8",
+  "model_size_kb": 47.6,
+  "test_accuracy": 0.9837,
+  "float_accuracy": 0.9805,
+  "preprocessing": {
+    "type": "MFCC",
+    "window_fn": "hann",
+    "lower_edge_hz": 20.0,
+    "upper_edge_hz": 8000.0
+  }
+}
