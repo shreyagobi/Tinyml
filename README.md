@@ -1,17 +1,21 @@
-# TinyML Lab Programs — Shreya G (2548553)
+# Lab 9: Person Detection with Visual Wake Words on ESP32
 
-MSc AI & ML, Tiny Machine Learning (MAI524B-5)
+**Aim:** Run a person-detection model on a laptop camera pipeline, prepare it for an ESP32 with TensorFlow Lite Micro, and compare the two.
 
-| Lab | Topic | Branch | Folder |
-|---|---|---|---|
-| 1 | Rotational dynamics & edge-AI payload safety | lab-1 | lab1 (code is in the lab manual) |
-| 2 | Multi-class HAR & quantization analysis | lab-2 | lab2 |
-| 3 | Spell/wand gesture classifier (CIA-1) | lab-3 | lab3 |
-| 4 | Quantization-aware training (QAT) | lab-4 | lab4 |
-| 5 | Keyword spotting (yes/no CNN) | lab-5 | lab5 |
-| 6 | Field-trial voice emergency stop | lab-6 | lab6 |
-| 7 | Visual Wake Words with transfer learning | lab-7 | lab7 |
-| 9 | Person detection on ESP32 | lab-9 | lab9 |
-| 10 | Full lab manual | main | manual |
+**Files**
+- `lab9/lab9_vww_esp32.ipynb`: the ESP32 notebook (outputs included).
+- `lab9/lab9_vww_esp32.py`: the code exported from the notebook.
+- `lab9/vww_replication_160px.ipynb`: the 160 × 160 replication notebook (outputs included).
+- `lab9/vww_replication_160px.py`: the code exported from the replication notebook.
 
-Lab 8 was a demonstration in class and is not included.
+**Results (laptop, 10 scenes, from the notebook output)**
+- Accuracy 0.80 (8 of 10); precision, recall and F1 of 0.833 for the person class.
+- Mean host inference 0.59 ms per frame; model size 293.52 KB.
+
+**Replication notebook (from its output):** from-scratch 50.6% and ImageNet-pretrained 80.4% accuracy. Both int8 models are about 307–310 KB, above the 250 KB budget.
+
+**Not yet done**
+- ESP32 measurements (tensor arena, inference time, detection accuracy on the board) are blank.
+- Failure case 1 still shows the placeholder "[enter recorded score]".
+
+Full write-up: [manual](https://github.com/shreyagobi/Tinyml/tree/main/manual).
